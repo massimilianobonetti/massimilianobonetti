@@ -8,8 +8,8 @@
 
 ### Selected Projects:
 - GPT-2 - implementation and exploration of GPT-2 from scratch in PyTorch
-- Risk-aware Reinforcement Learning ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0004370222001850)) — TRPO and PPO variants for coherent risk measures, including multi-core implementations
-- [Mobile application](https://github.com/gianfi12/AbboAccordiBonetti) — An app for reporting road traffic violations
+- Risk-averse Reinforcement Learning ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0004370222001850)) — TRPO and PPO variants and SOTA algorithms for coherent risk measures, including multi-core implementations
+- [SafeStreets](https://github.com/gianfi12/AbboAccordiBonetti) — mobile app for reporting road traffic violations
 - Adrenaline — Implementation of the board game in pure Java
 - Non-deterministic Turing Machine — Simulator written in pure C
 
