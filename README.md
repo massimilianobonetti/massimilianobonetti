@@ -14,7 +14,7 @@
 - Non-deterministic Turing Machine — Simulator written in pure C
 
 ### Side Projects:
-- [Birb-Hunt](https://github.com/massimilianobonetti/Birb-Hunt) - 3D video game developed with OpenGL and JavaScript. You can play it [here](https://massimilianobonetti.github.io/Birb-Hunt/)!
+- [Birb-Hunt](https://github.com/massimilianobonetti/Birb-Hunt) - 3D video game developed with WebGL and JavaScript. You can play it [here](https://massimilianobonetti.github.io/Birb-Hunt/)!
 - Digital circuit designed in VHDL
 
 ### Areas of Interest:
