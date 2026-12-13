@@ -1,14 +1,14 @@
 ## Warmest welcome to my page!
 
-🎓 MSc in Computer Science and Engineering, graduated cum laude at Politecnico di Milano, specialising in risk-aware Reinforcement Learning.
-🏅 Included in the Italian National Register of Excellence.
-📜 Qualified through the Italian State Examination for the profession of Information Engineer.
-🔭 Currently exploring LLM internals and applying Reinforcement Learning to systematic trading.
+🎓 MSc in Computer Science and Engineering, graduated cum laude at Politecnico di Milano, specialising in risk-aware Reinforcement Learning.<br>
+🏅 Included in the Italian National Register of Excellence.<br>
+📜 Qualified through the Italian State Examination for the profession of Information Engineer.<br>
+🔭 Currently exploring LLM internals and applying Reinforcement Learning to systematic trading.<br>
 ✨ I love exploring the intersection of technology, humanity, and art.
 
 ### Selected Projects:
 - GPT-2 - implementation and exploration of GPT-2 from scratch in PyTorch
-- Risk-aware Reinforcement Learning — TRPO and PPO variants for coherent risk measures, including multi-core implementations
+- Risk-aware Reinforcement Learning (code, [paper](https://www.sciencedirect.com/science/article/abs/pii/S0004370222001850)) — TRPO and PPO variants for coherent risk measures, including multi-core implementations
 - [Mobile application](https://github.com/gianfi12/AbboAccordiBonetti) — An app for reporting road traffic violations
 - Adrenaline — Implementation of the board game in pure Java
 - Non-deterministic Turing Machine — Simulator written in pure C
@@ -37,5 +37,5 @@ Gymnasium, SLURM, Keras, vLLM, .NET, LaTeX, Singularity
 
 Never forget: well-tested code and good documentation!
 
-A lot of beautiful things can be made by AI, a warm welcome by definition is not.
+A lot of beautiful things can be made by AI, a warm welcome by definition is not.<br>
 Made with ❤️ by human
