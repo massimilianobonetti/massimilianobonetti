@@ -38,4 +38,4 @@ Gymnasium, SLURM, Keras, vLLM, .NET, LaTeX, Singularity
 Never forget: well-tested code and good documentation!
 
 A lot of beautiful things can be made by AI, a warm welcome by definition is not.<br>
-Made with ❤️ by human
+Made with ❤️ by a human
